@@ -5,9 +5,9 @@
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Getting started with Cell Ranger in 2026](https://davetang.org/muse/2026/12/29/getting-started-with-cell-ranger-in-2026/)
+- [Gene set enrichment analysis with fgsea: 2026 update](https://davetang.org/muse/2026/12/29/gene-set-enrichment-analysis-with-fgsea-2026-update/)
+- [Analysing Atera spatial data with Seurat](https://davetang.org/muse/2026/12/29/analysing-atera-spatial-data-with-seurat/)
 - [Can anyone port edgeR?](https://davetang.org/muse/2026/11/29/can-anyone-port-edger/)
 - [Bioinformatics and AI](https://davetang.org/muse/2026/07/18/bioinformatics-and-ai/)
-- [Getting locked in](https://davetang.org/muse/2026/06/25/getting-locked-in/)
-- [Organic](https://davetang.org/muse/2026/05/09/organic/)
-- [State of the Blog](https://davetang.org/muse/2026/02/06/state-of-the-blog/)
 <!-- BLOG-POST-LIST:END -->
